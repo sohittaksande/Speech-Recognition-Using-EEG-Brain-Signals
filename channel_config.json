@@ -1,0 +1,37 @@
+{
+  "channels": [
+    "Cz",
+    "FCz",
+    "Fz",
+    "Fpz",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FC1",
+    "C1",
+    "C3",
+    "FC3",
+    "FC5",
+    "T7",
+    "C5",
+    "CP3",
+    "FT8",
+    "FC6",
+    "C4",
+    "F4",
+    "F8"
+  ],
+  "n_channels": 21,
+  "sfreq": 256.0,
+  "bandpass": [
+    1.0,
+    40.0
+  ],
+  "notch": 50.0,
+  "discard_seconds": 2.5,
+  "window_seconds": 2.0,
+  "step_seconds": 0.5,
+  "windows_per_trial_cap": 10,
+  "window_pick_mode": "uniform"
+}
